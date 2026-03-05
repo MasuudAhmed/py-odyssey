@@ -1,0 +1,32 @@
+"""
+for Name in "Masuud":
+  print(Name)
+"""
+#for Name in "Python":
+#print (Name)
+#Break keyword
+#break stops the loop
+"""for Name in "Python":
+ if Name == "h":
+  break 
+ print(Name)"""
+#Continue statement
+"""for Name in "Python":
+ if Name == "h":
+  continue
+ print(Name)"""
+for y in "Coding":
+  pass
+#Nested loops
+"""A nested loop is a loop inside a loop.
+
+The "inner loop" will be executed one time for each iteration of the "outer loop":
+"""
+adj = ["red", "big", "tasty"]
+fruits = ["apple", "banana", "cherry"]
+colours = ["white","blue","green"]
+
+for x in adj:
+  for y in fruits:
+    for z in colours:
+     print(x, y,z)
